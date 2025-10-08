@@ -5,7 +5,7 @@ import joblib
 model = joblib.load("model_latihan_klasifikasi_jeruk.joblib")
 
 st.set_page_config(
-	page_title="Klasifikasi Jeruk"
+	page_title="Klasifikasi Jeruk",
 	page_icon=":tangerine:"
 )
 
@@ -28,4 +28,5 @@ if st.button("Prediksi", type="primary"):
 	st.success(f"Prediksi **{prediksi}** dengan tingkat keyakinan **{presentase*100:.2f}%**")
 
 st.divider()
+
 st.caption("Dibuat dengan :tangerine: oleh Nad nad")
